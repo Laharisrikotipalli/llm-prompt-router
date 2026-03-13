@@ -45,7 +45,7 @@ Could you clarify your request? Are you asking about coding, data analysis, writ
 ---
 
 ## System Architecture
-
+```
 User Request
 ↓
 Intent Classification (LLM)
@@ -61,7 +61,7 @@ LLM Response Generation
 API Response
 ↓
 Logging (JSONL)
-
+```
 ---
 
 ## Installation and Setup
