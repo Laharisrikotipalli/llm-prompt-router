@@ -1,0 +1,11 @@
+# Sample Test Messages used to validate the prompt router
+1.how do i sort a list in python
+2.explain this sql query
+3.rewrite this sentence to sound professional
+4.I'm preparing for a job interview, any tips?
+5.what is the average of numbers 10, 20, 30
+6.hey
+7.can you write a poem about clouds
+8.fix this bug: for i in range(10) print(i)
+9.how do I structure a cover letter
+10.this paragraph sounds awkward can you improve it
